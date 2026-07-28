@@ -3,6 +3,11 @@
 ## CMYK reality
 Print is subtractive CMYK ink on reflective paper; screens are additive RGB light. CMYK's gamut is smaller, so neon/electric RGB colours cannot reproduce and shift duller. Specify colour as **CMYK percentages, never hex**. Continuous tone is simulated by halftone dots. Use ICC profiles and calibrated proofing to predict conversion.
 
+## Prepress Image Handling & CMYK Conversion
+- **Convert Before Layout**: When handling raw RGB photos or illustrations, always convert them to CMYK *before* placing them into the layout software. This prevents unexpected out-of-gamut color shifts during the final PDF export.
+- **ICC Profiles**: Use a standardized ICC profile for the conversion. For Amazon KDP and most POD printers, **US Web Coated (SWOP) v2** or **GRACol** are safe bets unless the printer explicitly requests Fogra39.
+- **Resolution**: All raster images must be placed at an effective resolution of **>= 300 PPI** at their final printed size. Line art and 1-bit monochrome images should be >= 600 PPI (ideal 1200 PPI) to prevent jagged edges.
+
 ## Two blacks
 - **Standard black = 100% K (0/0/0/100)**: mandatory for all body text, small type, barcodes, fine lines. Four-colour small text shows a coloured halo on any registration error.
 - **Rich black**: for large solid backgrounds, heavy borders, big display only. Layer colour under the K, e.g. **60C/40M/40Y/100K** (IngramSpark's recommended build; 100% K for text at 24 pt and below). Watch **Total Ink Coverage** — keep under the printer's limit (IngramSpark ~240%; others 240-300%). Never 400% (100/100/100/100) or registration black — it smears, sticks, and won't dry.

@@ -24,6 +24,21 @@ Cover height = bleed + trim height + bleed
   height = 0.125 + 8 + 0.125 = **8.25 in**.
   At 300 DPI that is **3093 × 2475 px**.
 
+## 1b. Hardcover (Case Laminate) dimensions
+
+Hardcovers require more complex math because the cover must wrap around heavy boards and fold into a hinge. **Do not use paperback math for hardcovers.**
+
+```
+Cover width = wrap/bleed + back board + hinge + spine width + hinge + front board + wrap/bleed
+Cover height = wrap/bleed + board height + wrap/bleed
+```
+
+- **Wrap/Bleed = 0.59 in (15 mm)** on all four outer edges. This is much larger than paperback bleed because it folds *over* the board to the inside.
+- **Hinge = 0.39 in (10 mm)** on both sides of the spine.
+- **Board Width = trim width - 0.0625 in**. (Example: A 6x9 book has a 5.9375 in board width).
+- **Board Height = trim height + 0.25 in**. (Example: A 6x9 book has a 9.25 in board height).
+- For Case Laminate, confirm precise board and hinge measurements using the KDP/IngramSpark Cover Calculator, as board thickness limits vary.
+
 ## 2. Spine width formula (by paper)
 
 `spine width (in) = page count × per-page caliper`

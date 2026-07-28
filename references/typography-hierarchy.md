@@ -15,6 +15,13 @@
 - One **first-line indent (0.25-0.5 in) OR** paragraph spacing, never both. First paragraph after a chapter title/major heading is **not** indented.
 - Remove **widows** (short last line at a page top; lone word ending a paragraph), **orphans** (first line at a page bottom), headings split from their paragraph, one-line paragraphs split across pages, and blank pages showing headers/folios.
 
+## Advanced Typesetting (H&J and Tracking)
+When laying out in professional software (InDesign, Affinity, Vellum) rather than a word processor, enforce these rules:
+- **Hyphenation Limits**: Limit consecutive hyphens to 2 or 3. Never hyphenate the last word of a paragraph, the last word on a page, or across a spread. Do not hyphenate proper nouns if it can be avoided.
+- **Justification (H&J)**: If using justified text, set strict limits for word spacing (e.g., Min 85%, Desired 100%, Max 115%) and letter spacing (e.g., Min -2%, Desired 0%, Max 2%) to prevent rivers of white space and unnatural stretching.
+- **Optical Margin Alignment**: Enable hanging punctuation (quotes, hyphens, periods hanging slightly outside the text frame) so the left and right margins appear optically straight.
+- **Tracking/Kerning**: Increase tracking slightly (+5 to +10) for small caps and uppercase-only text (like running heads or chapter titles). Use Optical kerning for display text and Metric kerning for body copy.
+
 ## Hierarchy (build by size/weight/space/position, not more fonts)
 
 | Element | Adult/professional | Textbook/workbook |
