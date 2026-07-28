@@ -6,6 +6,8 @@ description: >
 
 # Print Book Design — House Standard
 
+> **PUBLIC REPOSITORY SYNC REMINDER**: This skill is mirrored in a standalone public repository (`akeelbuilds/print-book-design`). After making significant upgrades and testing them here in the private monorepo, please remember to sync your changes and push a dot update to the public repository.
+
 Instructions for Claude. Apply this whenever designing, specifying, or reviewing anything destined for physical print. The book is a physical user interface: success comes from readability, navigation, instructional usefulness, printing reliability, and production cost — a design that also survives trimming, binding, ink variation, paper show-through, and print-on-demand production. Treat screen conventions (RGB, hex, pixel margins) as wrong defaults and translate them to print equivalents. When done well the parameters are invisible and the reader falls into the content.
 
 _Skill authored and maintained by Akeel. The "house standard" below is the family/FFIH publishing operation's defaults; Dr. Shameeza Khan is the publisher of record on the KDP account._
@@ -72,7 +74,7 @@ stale cached download). For calculators, barcode generators, and layout apps (KD
 IngramSpark, Kindlepreneur/Bookow barcodes, Vellum/Atticus/InDesign/Affinity): `references/tools-and-calculators.md`.
 
 ### KDP paperback floor (confirm every time)
-Minimum **24 interior pages**; final page count **even**; **blank front-matter pages count toward the
+Minimum **72 pages for Standard Colour**, and **24 pages for Black & White or Premium Colour**. The final page count must be **even**; **blank front-matter pages count toward the
 minimum**. Minimum text size **7 pt** (covers and interior). Recompute the spine and re-export the
 cover whenever the page count or paper changes. Full cover numbers: `references/kdp-cover-compliance.md`.
 

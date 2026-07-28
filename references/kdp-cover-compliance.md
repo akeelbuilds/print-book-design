@@ -97,7 +97,7 @@ Cover height = wrap/bleed + board height + wrap/bleed
 
 ## 6. Page-count and trim gates
 
-- **Minimum 24 interior pages**; even final page count.
+- **Minimum page count**: 72 pages for Standard Colour, 24 pages for Premium Colour and Black & White. Must be an even final page count.
 - 5 × 8, 6 × 9, 8.5 × 11, etc. are standard KDP trims; a book **wider than 6.12 in or taller than
   9 in** is a **large-trim** (higher POD cost). See `formats-trim-paper.md`.
 

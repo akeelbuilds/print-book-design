@@ -13,9 +13,9 @@ Print is subtractive CMYK ink on reflective paper; screens are additive RGB ligh
 - **Rich black**: for large solid backgrounds, heavy borders, big display only. Layer colour under the K, e.g. **60C/40M/40Y/100K** (IngramSpark's recommended build; 100% K for text at 24 pt and below). Watch **Total Ink Coverage** — keep under the printer's limit (IngramSpark ~240%; others 240-300%). Never 400% (100/100/100/100) or registration black — it smears, sticks, and won't dry.
 
 ## KDP colour options
-- **Standard colour** (lighter white paper): high-page-count books with fewer images, cost-sensitive.
-- **Premium colour** (heavier white paper): image-heavy books needing sharpness/richness.
-- **Black ink** on white/cream/eligible groundwood.
+- **Standard colour** (lighter white paper): high-page-count books with fewer images, cost-sensitive. **Requires a minimum of 72 pages.**
+- **Premium colour** (heavier white paper): image-heavy books needing sharpness/richness. **Requires a minimum of 24 pages.**
+- **Black ink** on white/cream/eligible groundwood. **Requires a minimum of 24 pages.**
 Colour books print on white paper; standard colour is paperback-oriented. Because colour raises unit cost, decide it during pricing, not after design.
 
 Practical mapping: **B&W** for puzzle/writing workbooks, teacher resources, text-led books; **standard colour** for long textbooks using colour mainly for navigation; **premium colour** for children's/illustrated/photographic books.

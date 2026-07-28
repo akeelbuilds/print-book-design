@@ -16,9 +16,9 @@ Trim is the finished size after the guillotine cut. It sets aspect ratio, words 
 House rule: 8.5 x 11 for workbooks/textbooks; 6 x 9 for reading-based books; 7 x 10 for teacher resources mixing text and activity.
 
 ## Paper stock (KDP options)
-- **Black ink**: white or cream, ~74-90 GSM; eligible groundwood ~60 GSM.
-- **Standard colour**: white, ~74-90 GSM — for high-page-count books with fewer images where cost matters.
-- **Premium colour**: white, ~88-105 GSM — for image-heavy children's/illustrated books needing sharpness.
+- **Black ink**: white or cream, ~74-90 GSM; eligible groundwood ~60 GSM. **(24 page minimum)**
+- **Standard colour**: white, ~74-90 GSM — for high-page-count books with fewer images where cost matters. **(72 page minimum)**
+- **Premium colour**: white, ~88-105 GSM — for image-heavy children's/illustrated books needing sharpness. **(24 page minimum)**
 - **White vs cream**: white = high contrast, correct for workbooks, textbooks, colour, diagrams, and pencil/pen response (house default). Cream = lower reflectance, less eye strain, best for long prose/fiction.
 
 ## Substrate physics (for judgement)
